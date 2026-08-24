@@ -1,0 +1,15 @@
+.pg {
+    background-color: rgb(148, 36, 36);
+    color: white;
+}
+
+.bt {
+    background-color: rgb(148, 36, 36);
+    width: 10px;
+}
+
+#btt {
+    background-color: rgb(148, 36, 36);
+    border-radius: 5px;
+    border-color: white;
+}

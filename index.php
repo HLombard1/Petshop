@@ -11,9 +11,10 @@ $pets = mysqli_query($conexao, "SELECT  * FROM animais_cadastrados");
         <meta charset="UTF-8">
         <meta name="viewport" content="width=device-width, initial-scale=1.0">
         <title>Petshop_maneiro</title>
+        <link rel="stylesheet" href="style/style.css">
     </head>
 
-    <body>
+    <body class="pg">
 
         <header>
             <h1>PETSHOP</h1>

@@ -3,20 +3,23 @@
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
     <title>Petshop_maneiro</title>
+    <link rel="stylesheet" href="../style/style.css">
 </head>
-<body>
+<body class="pg">
     <main>
+        
+        <a href="../index.php"><button id="btt"><img src="../img/images-removebg-preview.png" class="bt"></button></a>
         <h1>Cadastro do Pet</h1>
-        <form action="public/cadatrar.php" method="POST">
+        <form action="cadastrar_a.php" method="POST">
 
-            <label for="titulo">Animal:</label>
-            <input type="text" name="titulo">
+            <label for="animal">Animal:</label>
+            <input type="text" name="animal">
             <br>
-            <label for="autor">Raca:</label>
-            <input type="text" name="autor">
+            <label for="raca">Raca:</label>
+            <input type="text" name="raca">
             <br>
 
-            <button type="submit">Cadastrar</button>
+            <a href="../index.php"><button type="submit">Cadastrar</button></a>
         </form>
     </main>
 </body>
