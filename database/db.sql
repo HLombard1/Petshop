@@ -10,8 +10,10 @@ CREATE TABLE clientes (
 
 CREATE TABLE animais_cadastrados (
     id INT AUTO_INCREMENT PRIMARY KEY,
+    nome VARCHAR(200) NOT NULL,
     animal VARCHAR(200) NOT NULL,
     raca VARCHAR(200) NOT NULL,
+    idade VARCHAR(200) NOT NULL,
 
     id_cliente INT,
 
